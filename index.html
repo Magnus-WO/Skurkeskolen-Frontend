@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link rel="stylesheet" href="./src/css/index.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>school-frontend</title>
+  </head>
+  <body>
+    <main>
+      <h1>Velkommen til Skurkeadakdemiet</h1>
+      <h2>Legg til student</h2>
+      <form class="add-student-form">
+        <input type="text" id="add-student-txt" placeholder="Skriv inn navn" />
+        <input
+          type="text"
+          id="add-address-txt"
+          placeholder="Skriv inn addresse"
+        />
+        <button id="add-student-btn" type="submit">Legg til</button>
+      </form>
+      <p>Her er en liste over alle studentene våre</p>
+
+      <section id="students"></section>
+
+      <hr />
+      <button type="button" class="reset-btn">Reset</button>
+    </main>
+    <script type="module" src="./src/ts/index.ts"></script>
+  </body>
+</html>
